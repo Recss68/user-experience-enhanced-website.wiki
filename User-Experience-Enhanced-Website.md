@@ -39,11 +39,11 @@
 
 # PageSpeed Insights
 
-## Mobile Test / DHL - PageSpeed 71% - Lighthouse
+## Mobile Test / DHL - PageSpeed 71% - Lighthouse 67%
 ![image](https://github.com/user-attachments/assets/29fa4f0f-19a0-4fbe-9edc-cd28b0fde8c3)
 
 
-## Desktop Test / DHL - PageSpeed
+## Desktop Test / DHL - PageSpeed 94% - Lighthouse 
 ![image](https://github.com/user-attachments/assets/6c61d7fe-a2d8-49aa-8527-349ca4ae078e)
 
 
