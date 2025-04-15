@@ -74,4 +74,7 @@
 * Gebruik video-indelingen voor content met animaties - gebruik van de verkeerde files voor video's
 * Verwijder bronnen die de weergave blokkeren - onnodige files weglaten die weergave blokkeren in de website
 
+***
 
+# WebPageTest Performance test
+![1_waterfall_thumb](https://github.com/user-attachments/assets/9dba5e17-2d31-46c1-93c3-99efc01dd6e9)
